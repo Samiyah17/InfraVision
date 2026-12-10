@@ -1,0 +1,19 @@
+ROAD MODEL:
+- Model: YOLOv8n
+- Classes: crack, pothole
+- Test images: 48
+
+TEST METRICS:
+- Precision: 0.6211137440538326
+- Recall: 0.5873885835482123
+- mAP50: 0.5935789503054851
+- mAP50-95: 0.28747119066437027
+
+VISUAL PREDICTION VERIFICATION:
+- 48 prediction images were generated successfully.
+- crack_507.jpg: crack detected, bounding box visible, confidence 0.27.
+- crack_508.jpg: pothole detected instead of crack, bounding box visible, confidence 0.25.
+- pothole_1.jpg: pothole detected, bounding box visible, confidence 0.74.
+- pothole_107.jpg: pothole detected, bounding box visible, confidence 0.48.
+
+Visual inspection was performed on a small representative sample and should not be interpreted as a measure of overall model accuracy.

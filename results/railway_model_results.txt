@@ -1,0 +1,32 @@
+InfraVision Railway Model Summary
+
+RAILWAY DATASET:
+- Model-ready railway dataset
+- Training images: 6614
+- Validation images: 600
+- Test images: 297
+- Model classes: 9
+- Original class 0 was excluded because it had no validation/test instances.
+
+TRAINING:
+- Model: YOLOv8n
+- Planned epochs: 20
+- Completed epochs: 7
+- Training was manually interrupted during Epoch 8.
+
+TEST RESULTS FROM best.pt:
+- Precision: 0.3528
+- Recall: 0.4005
+- mAP50: 0.3274
+- mAP50-95: 0.1484
+
+PREDICTION RESULTS:
+- Test images processed: 297
+- Prediction images saved: 297
+- Output folder: runs/detect/results/railway_test_predictions
+
+VISUAL VERIFICATION:
+- Bounding boxes and confidence labels were successfully generated.
+- Five representative prediction images were visually inspected.
+- The boxes were observed on railway-track/track-component regions.
+- Example model labels included railway_class_1, railway_class_7 and railway_class_9.

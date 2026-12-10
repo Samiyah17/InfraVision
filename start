@@ -1,0 +1,10 @@
+cd C:\Users\ADMIN\Desktop\InfraVision
+
+.\.venv\Scripts\activate
+
+streamlit run frontend\app.py
+
+
+
+
+

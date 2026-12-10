@@ -1,0 +1,16 @@
+
+# Python virtual environment
+.venv/
+
+# Temporary Python files
+__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,78 @@
+﻿PROJECT TITLE:
+InfraVision: AI-Based Infrastructure Stress Assessment
+
+1. PROJECT PURPOSE
+InfraVision uses YOLO-based computer vision to detect visible defects in road and railway infrastructure from images. The project also includes an environmental-analysis component using ERA5-Land temperature data and NOAA ONI data.
+
+2. ROAD COMPONENT
+Dataset:
+- Clean road dataset
+- Classes: crack and pothole
+- Total test images: 48
+
+Model:
+- YOLOv8n
+- Road model: runs/detect/results/road_yolov8n/weights/best.pt
+- Training completed: 20 epochs
+
+Road test results:
+- Precision: 0.6211137440538326
+- Recall: 0.5873885835482123
+- mAP50: 0.5935789503054851
+- mAP50-95: 0.28747119066437027
+
+Road prediction output:
+- runs/detect/results/road_test_predictions
+
+3. RAILWAY COMPONENT
+Dataset:
+- Public railway defect dataset
+- 9 model classes after preprocessing
+- Test images: 297
+- Original class ID 0 was excluded because it had no validation/test instances.
+- The exact real-world defect names corresponding to the remaining class IDs were not verified, so they must NOT be given specific defect names.
+
+Model:
+- YOLOv8n
+- Railway model: runs/detect/results/railway_yolov8n/weights/best.pt
+- Planned training: 20 epochs
+- Completed training: 7 epochs
+- Training was interrupted during epoch 8.
+
+Railway test results:
+- Precision: 0.3528
+- Recall: 0.4005
+- mAP50: 0.3274
+- mAP50-95: 0.1484
+
+Railway prediction output:
+- runs/detect/results/railway_test_predictions
+
+4. ENVIRONMENTAL COMPONENT
+- ERA5-Land monthly 2m temperature data for the India-region bounding box, 2021–2025, processed successfully.
+- NOAA ONI data for 2021–2025 processed and classified into El Niño, La Niña and Neutral phases.
+- Temperature anomalies, ENSO-phase summaries, ONI-temperature relationship and environmental visualizations completed.
+- Environmental analysis is presented as contextual analysis; it does not establish that ENSO or temperature caused individual infrastructure defects.
+
+5. IMPORTANT PROJECT LIMITATIONS
+- Do not claim that the railway dataset is Rail-5k.
+- Do not invent or assign specific names to the 9 railway model classes.
+- Do not claim railway training completed 20 epochs.
+- Road and railway results must be reported separately.
+
+6. AVAILABLE IMPORTANT FILES
+Road:
+- runs/detect/results/road_yolov8n/weights/best.pt
+- runs/detect/results/road_test_predictions
+- results/road_model_results.txt
+
+Railway:
+- runs/detect/results/railway_yolov8n/weights/best.pt
+- runs/detect/results/railway_yolov8n/weights/last.pt
+- runs/detect/results/railway_test_predictions
+- results/railway_model_results.txt
+
+Datasets:
+- dataset/road/data.yaml
+- dataset/railway_model/data.yaml
+

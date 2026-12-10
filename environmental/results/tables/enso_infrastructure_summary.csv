@@ -1,0 +1,4 @@
+﻿enso_phase,months,average_temperature_c,average_anomaly_c,average_oni,infrastructure_interpretation
+El Niño,12,14.757187696818017,-0.11222419898488356,1.325,Climate context for examining associated temperature and rainfall variations
+La Niña,26,13.072442624040683,-0.07723372693340261,-0.7346153846153847,Climate context for examining associated temperature and rainfall variations
+Neutral,22,17.05431605278637,0.15248942218577696,-0.11818181818181818,Reference ENSO condition for comparison
